@@ -18,7 +18,7 @@ class PurifyBehavior extends Behavior
         parent::init();
         $this->config = function ($conf) {
             $conf->set('HTML.AllowedElements', ['p', 'div', 'a', 'br', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6',
-                'table', 'thead', 'tbody', 'tr', 'th', 'td', 'ul', 'ol', 'li', 'b', 'i', 'strike', 'img', 'hr']);
+                'table', 'thead', 'tbody', 'tr', 'th', 'td', 'ul', 'ol', 'li', 'b', 'i', 'u', 'strike', 'img', 'hr']);
             $conf->set('HTML.AllowedAttributes', 'src, height, width, alt, align, class, target, href, target');
             $conf->set('Filter.ExtractStyleBlocks.Escaping', false);
         };
